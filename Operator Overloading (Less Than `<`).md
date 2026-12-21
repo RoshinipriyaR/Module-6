@@ -25,7 +25,33 @@ To write a Python program that demonstrates **operator overloading** by overload
 ---
 
 ## 💻 Program
+````
+class A:
+    # Step 1: Initialize the object with a value
+    def __init__(self, a):
+        self.a = a
 
+    # Step 2: Overload the '<' operator
+    def __lt__(self, o):
+        if self.a < o.a:
+            return "ob1 is less than ob2"
+        else:
+            return "ob2 is less than ob1"
+
+
+# Step 3: Create two objects with values
+ob1 = A(2)
+ob2 = A(3)
+
+# Step 4: Use the overloaded '<' operator
+print(ob1 < ob2)
+
+`````
 ## Output
+`````
+ob1 is less than ob2
 
+`````
 ## Result
+The Python program to overload the less-than (<) operator using the __lt__() magic method was executed successfully, and the output was verified.
+Would you like me to modify the program to accept user input using input(), or explain how the __lt__() magic method works line by line?
